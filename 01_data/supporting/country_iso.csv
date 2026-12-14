@@ -1,0 +1,179 @@
+country_code,country_name,region,is_domestic
+ABW,Aruba,Americas,0
+AGO,Angola,Africa,0
+AIA,Anguilla,Americas,0
+ALB,Albania,Europe,0
+AND,Andorra,Europe,0
+ARE,United Arab Emirates,Asia,0
+ARG,Argentina,Americas,0
+ARM,Armenia,Asia,0
+ASM,American Samoa,Oceania,0
+ATA,Antarctica,Antarctica,0
+ATF,French Southern Territories,Antarctica,0
+AUS,Australia,Oceania,0
+AUT,Austria,Europe,0
+AZE,Azerbaijan,Asia,0
+BDI,Burundi,Africa,0
+BEL,Belgium,Europe,0
+BEN,Benin,Africa,0
+BFA,Burkina Faso,Africa,0
+BGD,Bangladesh,Asia,0
+BGR,Bulgaria,Europe,0
+BHR,Bahrain,Asia,0
+BHS,Bahamas,Americas,0
+BIH,Bosnia and Herzegovina,Europe,0
+BLR,Belarus,Europe,0
+BOL,Bolivia,Americas,0
+BRA,Brazil,Americas,0
+BRB,Barbados,Americas,0
+BWA,Botswana,Africa,0
+CAF,Central African Republic,Africa,0
+CHE,Switzerland,Europe,0
+CHL,Chile,Americas,0
+CHN,China,Asia,0
+CIV,Cote d Ivoire,Africa,0
+CMR,Cameroon,Africa,0
+CN,China,Asia,0
+COL,Colombia,Americas,0
+COM,Comoros,Africa,0
+CPV,Cabo Verde,Africa,0
+CRI,Costa Rica,Americas,0
+CUB,Cuba,Americas,0
+CYM,Cayman Islands,Americas,0
+CYP,Cyprus,Europe,0
+CZE,Czechia,Europe,0
+DEU,Germany,Europe,0
+DJI,Djibouti,Africa,0
+DMA,Dominica,Americas,0
+DNK,Denmark,Europe,0
+DOM,Dominican Republic,Americas,0
+DZA,Algeria,Africa,0
+ECU,Ecuador,Americas,0
+EGY,Egypt,Africa,0
+ESP,Spain,Europe,0
+EST,Estonia,Europe,0
+ETH,Ethiopia,Africa,0
+FIN,Finland,Europe,0
+FJI,Fiji,Oceania,0
+FRA,France,Europe,0
+FRO,Faroe Islands,Europe,0
+GAB,Gabon,Africa,0
+GBR,United Kingdom,Europe,0
+GEO,Georgia,Asia,0
+GGY,Guernsey,Europe,0
+GHA,Ghana,Africa,0
+GIB,Gibraltar,Europe,0
+GLP,Guadeloupe,Americas,0
+GNB,Guinea-Bissau,Africa,0
+GRC,Greece,Europe,0
+GTM,Guatemala,Americas,0
+GUY,Guyana,Americas,0
+HKG,Hong Kong,Asia,0
+HND,Honduras,Americas,0
+HRV,Croatia,Europe,0
+HUN,Hungary,Europe,0
+IDN,Indonesia,Asia,0
+IMN,Isle of Man,Europe,0
+IND,India,Asia,0
+IRL,Ireland,Europe,0
+IRN,Iran,Asia,0
+IRQ,Iraq,Asia,0
+ISL,Iceland,Europe,0
+ISR,Israel,Asia,0
+ITA,Italy,Europe,0
+JAM,Jamaica,Americas,0
+JEY,Jersey,Europe,0
+JOR,Jordan,Asia,0
+JPN,Japan,Asia,0
+KAZ,Kazakhstan,Asia,0
+KEN,Kenya,Africa,0
+KHM,Cambodia,Asia,0
+KIR,Kiribati,Oceania,0
+KNA,Saint Kitts and Nevis,Americas,0
+KOR,South Korea,Asia,0
+KWT,Kuwait,Asia,0
+LAO,Laos,Asia,0
+LBN,Lebanon,Asia,0
+LBY,Libya,Africa,0
+LCA,Saint Lucia,Americas,0
+LIE,Liechtenstein,Europe,0
+LKA,Sri Lanka,Asia,0
+LTU,Lithuania,Europe,0
+LUX,Luxembourg,Europe,0
+LVA,Latvia,Europe,0
+MAC,Macao,Asia,0
+MAR,Morocco,Africa,0
+MCO,Monaco,Europe,0
+MDG,Madagascar,Africa,0
+MDV,Maldives,Asia,0
+MEX,Mexico,Americas,0
+MKD,North Macedonia,Europe,0
+MLI,Mali,Africa,0
+MLT,Malta,Europe,0
+MMR,Myanmar,Asia,0
+MNE,Montenegro,Europe,0
+MOZ,Mozambique,Africa,0
+MRT,Mauritania,Africa,0
+MUS,Mauritius,Africa,0
+MWI,Malawi,Africa,0
+MYS,Malaysia,Asia,0
+MYT,Mayotte,Africa,0
+NAM,Namibia,Africa,0
+NCL,New Caledonia,Oceania,0
+NGA,Nigeria,Africa,0
+NIC,Nicaragua,Americas,0
+NLD,Netherlands,Europe,0
+NOR,Norway,Europe,0
+NPL,Nepal,Asia,0
+NZL,New Zealand,Oceania,0
+OMN,Oman,Asia,0
+PAK,Pakistan,Asia,0
+PAN,Panama,Americas,0
+PER,Peru,Americas,0
+PHL,Philippines,Asia,0
+PLW,Palau,Oceania,0
+POL,Poland,Europe,0
+PRI,Puerto Rico,Americas,0
+PRT,Portugal,Europe,1
+PRY,Paraguay,Americas,0
+PYF,French Polynesia,Oceania,0
+QAT,Qatar,Asia,0
+ROU,Romania,Europe,0
+RUS,Russia,Europe,0
+RWA,Rwanda,Africa,0
+SAU,Saudi Arabia,Asia,0
+SDN,Sudan,Africa,0
+SEN,Senegal,Africa,0
+SGP,Singapore,Asia,0
+SLE,Sierra Leone,Africa,0
+SLV,El Salvador,Americas,0
+SMR,San Marino,Europe,0
+SRB,Serbia,Europe,0
+STP,Sao Tome and Principe,Africa,0
+SUR,Suriname,Americas,0
+SVK,Slovakia,Europe,0
+SVN,Slovenia,Europe,0
+SWE,Sweden,Europe,0
+SYC,Seychelles,Africa,0
+SYR,Syria,Asia,0
+TGO,Togo,Africa,0
+THA,Thailand,Asia,0
+TJK,Tajikistan,Asia,0
+TMP,Timor-Leste,Asia,0
+TUN,Tunisia,Africa,0
+TUR,Turkey,Asia,0
+TWN,Taiwan,Asia,0
+TZA,Tanzania,Africa,0
+UGA,Uganda,Africa,0
+UKR,Ukraine,Europe,0
+UMI,United States Minor Outlying Islands,Oceania,0
+UNK,Unknown,Unknown,0
+URY,Uruguay,Americas,0
+USA,United States,Americas,0
+UZB,Uzbekistan,Asia,0
+VEN,Venezuela,Americas,0
+VGB,British Virgin Islands,Americas,0
+VNM,Vietnam,Asia,0
+ZAF,South Africa,Africa,0
+ZMB,Zambia,Africa,0
+ZWE,Zimbabwe,Africa,0
