@@ -1,0 +1,3 @@
+hotel_name,city,country,total_rooms,capacity_note
+City Hotel,Lisbon,Portugal,230,Estimasi operasional dari peak concurrent occupied rooms (226 kamar) + buffer ~2%
+Resort Hotel,Algarve,Portugal,190,Estimasi operasional dari peak concurrent occupied rooms (187 kamar) + buffer ~2%

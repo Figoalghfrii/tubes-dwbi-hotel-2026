@@ -1,0 +1,37 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Python & Jupyter / Colab
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Credentials & Environment
+.env
+*.pem
+*.key
+
+# Large Archives & Logs (jangan push file zip besar seperti ScienceDirect 67MB)
+*.zip
+*.rar
+*.7z
+*.log
+
+# Pentaho temporary files
+*.kettle
+.kettle/
+
+# Uncomment baris di bawah jika tidak ingin push dataset mentah 16,8 MB ke GitHub:
+# 01_data/raw/hotel_bookings.csv
