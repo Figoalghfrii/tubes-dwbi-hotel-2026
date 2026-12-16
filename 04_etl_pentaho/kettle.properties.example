@@ -1,0 +1,9 @@
+# Salin variabel berikut ke file lokal: C:\Users\<user>\.kettle\kettle.properties
+# Lalu restart Pentaho Spoon agar variabel terbaca oleh semua file .ktr dan .kjb.
+# JANGAN pernah commit file kettle.properties asli (berisi kredensial) ke GitHub!
+
+HOTEL_DB_HOST=ISI_HOST_MYSQL_ATAU_AIVEN_DI_SINI
+HOTEL_DB_PORT=ISI_PORT_MYSQL_ATAU_AIVEN
+HOTEL_DB_NAME=dw_hotel_kpi
+HOTEL_DB_USER=ISI_USERNAME_DB_DI_SINI
+HOTEL_DB_PASS=ISI_PASSWORD_DB_DI_SINI
