@@ -139,6 +139,33 @@ WHERE f.predicted_is_canceled IS NOT NULL
 GROUP BY h.hotel_name, s.market_segment
 ORDER BY revenue_at_risk DESC;
 
+-- 4e. Spot-check keselarasan id_booking antara CSV hasil Colab dan tabel fact_booking
+--     Memastikan surrogate key AUTO_INCREMENT tidak bergeser setelah Truncate & Reload
+SELECT
+    MIN(id_booking) AS min_id_booking,
+    MAX(id_booking) AS max_id_booking,
+    COUNT(*)        AS total_baris_fact
+FROM fact_booking;
+
+--     Cek 5 baris pertama 2017 (id_booking 9769 s.d. 9773):
+--     - Semua harus bertahun 2017
+--     - id_booking 9769: predicted_is_canceled = 1, predicted_revenue_at_risk = 57.60 (= potential_revenue)
+--     - id_booking 9773: predicted_is_canceled = 1, predicted_revenue_at_risk = 128.88 (= potential_revenue)
+SELECT
+    f.id_booking,
+    w.tahun,
+    w.tanggal,
+    h.hotel_name,
+    f.potential_revenue,
+    f.predicted_is_canceled,
+    f.cancel_probability,
+    f.predicted_revenue_at_risk
+FROM fact_booking f
+INNER JOIN dim_waktu w ON f.id_waktu = w.id_waktu
+INNER JOIN dim_hotel h ON f.id_hotel = h.id_hotel
+WHERE f.id_booking IN (9769, 9770, 9771, 9772, 9773)
+ORDER BY f.id_booking;
+
 -- ============================================================================
 -- OPSIONAL (BERSIH-BERSIH): Hapus tabel staging setelah verifikasi sukses
 -- ============================================================================

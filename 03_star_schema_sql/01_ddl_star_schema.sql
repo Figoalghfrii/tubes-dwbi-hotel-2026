@@ -114,7 +114,7 @@ CREATE TABLE dim_deposit (
 
 -- ============================================================================
 -- 7. TABEL FAKTA RESERVASI HOTEL (fact_booking)
---    Grain : 1 baris = 1 transaksi reservasi hotel valid (119.208 baris bersih)
+--    Grain : 1 baris = 1 record reservasi kamar valid (surrogate key id_booking; 119.208 baris bersih)
 -- ============================================================================
 CREATE TABLE fact_booking (
     id_booking                 INT           NOT NULL AUTO_INCREMENT,
